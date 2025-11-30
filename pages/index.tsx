@@ -97,6 +97,7 @@ export default function Home() {
     setEditingId(null);
     setTitle('');
     setDescription('');
+    setError('')
   }
 
   async function toggleComplete(todo) {
